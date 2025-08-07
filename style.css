@@ -1,0 +1,52 @@
+/* style.css 파일 */
+
+/* 페이지 전체에 적용될 기본 스타일 */
+body {
+    font-family: 'Helvetica Neue', sans-serif; /* 깔끔한 기본 폰트 설정 */
+    line-height: 1.6; /* 줄 간격을 넓혀 가독성 확보 */
+    margin: 20px; /* 페이지 바깥쪽에 약간의 여백 주기 */
+    background-color: #f4f4f4; /* 은은한 회색 배경색 */
+    color: #333; /* 기본 글자색은 어두운 회색 */
+}
+
+/* 가장 큰 제목(가게 이름) 스타일 */
+h1 {
+    color: #c0392b; /* 중국집에 어울리는 붉은색 계열 */
+    text-align: center; /* 제목을 가운데로 정렬 */
+}
+
+/* 두 번째로 큰 제목들(대표 메뉴, 오시는 길 등) 스타일 */
+h2 {
+    border-bottom: 2px solid #c0392b; /* 제목 아래에 붉은색 밑줄 추가 */
+    padding-bottom: 5px; /* 밑줄과 글자 사이 여백 */
+}
+
+/* 메뉴 목록 스타일 */
+ul {
+    list-style: none; /* 목록 앞의 점(•) 없애기 */
+    padding: 0; /* 안쪽 여백 없애기 */
+}
+ul li img {
+    width: 100%; /* 이미지가 부모 요소(li)의 너비에 꽉 차게 */
+    max-width: 400px; /* 하지만 너무 커지지는 않도록 최대 너비 제한 */
+    margin-top: 10px; /* 메뉴 이름과 사진 사이에 약간의 여백 */
+    border: 3px solid #fff; /* 흰색 테두리 추가 */
+    border-radius: 8px; /* 모서리를 살짝 둥글게 */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* 은은한 그림자 효과 */
+}
+
+.reservation-button {
+    display: inline-block; /* 버튼 크기를 지정하기 위해 필요 */
+    background-color: #03C75A; /* 네이버를 상징하는 녹색 */
+    color: white; /* 글자는 흰색 */
+    padding: 15px 30px; /* 버튼의 안쪽 여백 (상하 15px, 좌우 30px) */
+    border-radius: 8px; /* 모서리를 둥글게 */
+    text-decoration: none; /* 링크 밑줄 없애기 */
+    font-weight: bold; /* 글자를 두껍게 */
+    font-size: 18px; /* 글자 크기를 키워서 잘 보이게 */
+    transition: background-color 0.2s; /* 마우스를 올렸을 때 배경색이 부드럽게 변하는 효과 */
+}
+/* 버튼에 마우스를 올렸을 때의 스타일 */
+.reservation-button:hover {
+    background-color: #02b050; /* 살짝 더 어두운 녹색으로 변경 */
+}
