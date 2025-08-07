@@ -1,0 +1,16 @@
+(20250807)
+- css/js 폴더 만들기
+    - css/style.css
+    - js/swiper.js 등
+
+- swiper 가져와서 js 폴더에 넣기(css는 css 폴더에)
+    - 링크: https://swiperjs.com/get-started#use-swiper-from-cdn
+
+- reset.css 만들기(구글링이나 잼미니)
+
+- 사용할 폰트 가져오기(눈누나 구글링)
+    - Pretendard-variable
+    - 을지로체
+
+- 상세메뉴 폴더로 만들기
+    - 예시) sub/about.html
